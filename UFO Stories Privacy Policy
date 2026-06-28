@@ -1,0 +1,91 @@
+_Last updated: [6/23/2026]_
+
+These Terms of Service (“**Terms**”) govern your use of the **UFO Stories** mobile application (the “**App**”), operated by **[Joseph McFadden]** (“we”, “us”, “our”). By downloading, installing, or using the App, you agree to these Terms. If you don’t agree, please don’t use the App.
+
+If you have questions, contact us at **[insectalins@gmail.com]**.
+
+---
+
+## 1. Who can use the App
+
+You must be at least **13 years old** (or the minimum digital‑consent age in your country, whichever is higher) to use the App. The content covers historical UFO, USO, abduction, contact, and cryptid encounters and may be unsettling to some listeners; parental discretion is advised for younger audiences who are permitted to use the App.
+
+## 2. What the App is
+
+Whispers From Beyond is a voice‑only storytelling app. When you tap **Conjure a New Story**, the App uses third‑party artificial‑intelligence services to:
+
+1. Write a narrative anchored to historical encounters reported in civilian witness accounts, ship’s logs, folklore, and the public historical record; and
+2. Synthesize that narrative as a spoken‑audio recording.
+
+The generated stories are then stored in our backend so they can be played back on demand.
+
+## 3. The content is AI‑generated — important disclaimers
+
+- **Not journalism, not fact.** Stories are produced by large language models and text‑to‑speech systems. While the App instructs the model to anchor stories in real people, places, and dates, **AI systems can and do make factual errors, invent details, or attribute events incorrectly.** Treat every story as **dramatized entertainment inspired by historical reports**, not as a verified historical account.
+- **No professional advice.** Nothing in the App is medical, psychological, legal, scientific, religious, financial, or safety advice. Don’t make decisions based on a story you heard in the App.
+- **Sensitive content.** Stories may discuss abductions, missing persons, deaths, and unsettling phenomena. If this kind of content is harmful to you, please don’t use the App.
+
+## 4. Your use of the App
+
+You agree to use the App lawfully and to **not**:
+
+- Use the App, or any generated content, to harass, defame, dox, or harm any real person referenced in a story.
+- Attempt to reverse‑engineer, decompile, or extract the model weights, prompts, audio voice models, or backend code of the App.
+- Submit topics that solicit content that is illegal, hateful, sexual content involving minors, instructions for violence, or other content prohibited by the policies of our underlying AI providers (Anthropic, ElevenLabs).
+- Abuse the **Conjure a New Story** function in a way that constitutes denial‑of‑service, rate‑limit evasion, or scraping (for example, automating story generation at scale).
+- Resell, sublicense, or commercially redistribute the audio recordings as a stand‑alone audio product.
+
+We may suspend or terminate access for any user who violates these rules, with or without notice.
+
+## 5. Shared library
+
+By tapping **Conjure a New Story**, you understand that the resulting story will be added to a shared library that other users of the App can browse and play. You are not the author of generated content (we are not the author either — see Section 7). You do not have a right to require us to remove a story you triggered, but you may request removal of a specific story for legitimate reasons (defamation, copyright concerns, etc.) by emailing **[insectalins@gmail.com]**.
+
+## 6. Audio playback
+
+The App configures itself to allow audio to continue playing while the App is in the background or your phone is locked. This relies on the **foreground service (media playback)** permission on Android and the **background audio** entitlement on iOS. You can stop playback at any time via the App or your operating system’s media controls.
+
+## 7. Intellectual property
+
+- The App, its design, its prompts, its source code, and its audio voice configuration are owned by us or our licensors and protected by intellectual‑property laws.
+- Generated story text and audio are produced by third‑party AI services. The legal status of AI‑generated works varies by jurisdiction; we make **no claim of copyright ownership** over individual generated stories and grant no exclusive rights in them to any user. You may listen for personal, non‑commercial enjoyment.
+- Third‑party trademarks, names, places, and historical references that appear in stories belong to their respective owners and are referenced for historical and educational purposes only.
+
+## 8. Third‑party services
+
+The App relies on third‑party services to function, including (but not limited to) **Anthropic** (Claude language model), **ElevenLabs** (text‑to‑speech), and our **cloud hosting provider**. Their availability, policies, and pricing are outside our control. If they change or become unavailable, parts of the App (especially story generation) may stop working. Their terms and privacy policies apply to data processed by them.
+
+## 9. Updates, changes, and discontinuation
+
+We may update, modify, suspend, or discontinue any part of the App at any time, with or without notice. We may add or remove features, change the available voices, change the underlying AI models, or change pricing if paid features are introduced in the future.
+
+## 10. No warranties
+
+THE APP IS PROVIDED **“AS IS” AND “AS AVAILABLE.”** TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, NON‑INFRINGEMENT, AND UNINTERRUPTED OR ERROR‑FREE OPERATION. WE DO NOT WARRANT THAT THE CONTENT GENERATED BY THE APP IS ACCURATE, TRUE, OR FREE FROM ERRORS.
+
+## 11. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT WILL WE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUES, DATA, OR GOODWILL, ARISING FROM OR RELATED TO YOUR USE OF THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL CUMULATIVE LIABILITY ARISING OUT OF THESE TERMS OR YOUR USE OF THE APP WILL NOT EXCEED **USD $50** OR THE AMOUNT YOU HAVE PAID US FOR THE APP IN THE 12 MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM, WHICHEVER IS GREATER.
+
+Some jurisdictions don’t allow some of these limitations. In those jurisdictions, the above limitations apply only to the maximum extent permitted by law.
+
+## 12. Indemnification
+
+You agree to defend, indemnify, and hold harmless **[Joseph McFadden]** and its officers, employees, and contractors from any third‑party claim arising from (a) your misuse of the App, (b) your violation of these Terms, or (c) content you specifically requested the App to generate.
+
+## 13. Governing law and disputes
+
+These Terms are governed by the laws of **[Utah, USA]**, without regard to its conflict‑of‑laws rules. Any dispute will be resolved exclusively in the state or federal courts located in **[Kaysville, Utah, USA]**, and you consent to the personal jurisdiction of those courts. If you are a consumer resident in the EU/UK/other jurisdictions with mandatory local rules, nothing in this section deprives you of protections that cannot be waived under local law.
+
+## 14. Termination
+
+You can stop using the App at any time by uninstalling it. We may terminate or restrict your access to the App at any time, with or without cause, especially for violations of Section 4.
+
+## 15. Changes to these Terms
+
+We may update these Terms from time to time. The “Last updated” date at the top will change accordingly. Material changes will be highlighted in the App or on this page. Continued use of the App after a change takes effect constitutes acceptance of the revised Terms.
+
+## 16. Contact
+
+**[Joseph McFadden
+Email: **[insectalins@gmail.com]**
